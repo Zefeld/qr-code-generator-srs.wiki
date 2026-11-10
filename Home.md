@@ -9,3 +9,6 @@
 [Открыть Project и диаграмму Ганта](https://github.com/users/Zefeld/projects/2).
 
 [Процесс разработки](https://github.com/Zefeld/qr-code-generator-srs/wiki/Процесс-разработки) — ветки, Pull Requests, CI, релиз и результаты проверок.
+
+
+Лабораторная работа № 4: [проектирование и нормализация базы данных](https://github.com/Zefeld/qr-code-generator-srs/wiki/normalization).
